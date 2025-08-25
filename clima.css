@@ -1,0 +1,83 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 24px;
+  background: linear-gradient(135deg, #7681e7, #73b0e2, #aedfee);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 30px;
+}
+
+input {
+    width: 300px;
+    height: 45px;
+    border-radius: 30px;
+    border: none;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 19px;
+    text-align: center;
+
+}
+
+h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+  font-family: "Josefin Sans", sans-serif;
+}
+
+
+button {
+  background: #325db9;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+ 
+}
+
+button:hover {
+  background: #205a7c;
+  transform: scale(1.05);
+}
+
+
+#temperatura {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  width: 300px;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 20px;
+}
+
+#temperatura p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+
+a button {
+  margin-top: 15px;
+  background: #3150a7;
+}
+a button:hover {
+  background: #212669;
+}

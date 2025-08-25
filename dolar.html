@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cotação do Dólar</title>
+  <link rel="stylesheet" href="dolar.css">
+  
+    <!-- fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>Cotação do Dólar</h1>
+  <button onclick="buscarDolar()">Atualizar Cotação</button>
+  <div id="resultado"></div>
+
+  <script>
+    async function buscarDolar() {
+      const url = "https://economia.awesomeapi.com.br/json/last/USD-BRL";
+      try {
+        const resp = await fetch(url);
+        const dados = await resp.json();
+        const dolar = dados.USDBRL;
+        document.getElementById("resultado").innerHTML = `
+          <p><strong>Valor Atual:</strong> R$ ${parseFloat(dolar.bid).toFixed(2)}</p>
+          <p><strong>Máximo do Dia:</strong> R$ ${parseFloat(dolar.high).toFixed(2)}</p>
+          <p><strong>Mínimo do Dia:</strong> R$ ${parseFloat(dolar.low).toFixed(2)}</p>
+        `;
+      } catch (erro) {
+        document.getElementById("resultado").innerText = "Erro ao buscar cotação.";
+      }
+    }
+
+  </script>
+
+  <a href="index.html">
+  <button>Voltar</button>
+    </a>
+
+</body>
+</html>
